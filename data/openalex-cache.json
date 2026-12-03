@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-01T22:33:58+00:00",
+ "fetchedAt": "2026-12-03T03:46:03+00:00",
  "id": "https://openalex.org/A5029218215",
- "citations": 4776,
+ "citations": 4782,
  "works": 198,
  "hIndex": 35,
  "i10Index": 85,
@@ -65,27 +65,27 @@
   {
    "year": 2020,
    "works": 21,
-   "citations": 667
+   "citations": 668
   },
   {
    "year": 2021,
    "works": 8,
-   "citations": 528
+   "citations": 525
   },
   {
    "year": 2022,
    "works": 14,
-   "citations": 516
+   "citations": 518
   },
   {
    "year": 2023,
    "works": 19,
-   "citations": 531
+   "citations": 532
   },
   {
    "year": 2024,
    "works": 11,
-   "citations": 552
+   "citations": 553
   },
   {
    "year": 2025,
@@ -95,7 +95,7 @@
   {
    "year": 2026,
    "works": 32,
-   "citations": 451
+   "citations": 455
   }
  ]
 }
