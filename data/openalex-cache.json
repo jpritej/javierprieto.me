@@ -1,11 +1,11 @@
 {
- "fetchedAt": "2026-12-06T13:25:31+00:00",
+ "fetchedAt": "2026-12-07T15:13:03+00:00",
  "id": "https://openalex.org/A5029218215",
- "citations": 4794,
+ "citations": 4812,
  "works": 198,
- "hIndex": 36,
- "i10Index": 85,
- "impact": 4.633333333333334,
+ "hIndex": 35,
+ "i10Index": 86,
+ "impact": 4.666666666666667,
  "byYear": [
   {
    "year": 2009,
@@ -60,17 +60,17 @@
   {
    "year": 2019,
    "works": 22,
-   "citations": 462
+   "citations": 465
   },
   {
    "year": 2020,
    "works": 21,
-   "citations": 669
+   "citations": 668
   },
   {
    "year": 2021,
    "works": 8,
-   "citations": 525
+   "citations": 526
   },
   {
    "year": 2022,
@@ -80,22 +80,22 @@
   {
    "year": 2023,
    "works": 19,
-   "citations": 532
+   "citations": 535
   },
   {
    "year": 2024,
    "works": 11,
-   "citations": 554
+   "citations": 552
   },
   {
    "year": 2025,
    "works": 16,
-   "citations": 597
+   "citations": 599
   },
   {
    "year": 2026,
    "works": 32,
-   "citations": 463
+   "citations": 475
   }
  ]
 }
