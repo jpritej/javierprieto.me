@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-17T10:56:09+00:00",
+ "fetchedAt": "2026-12-18T10:30:21+00:00",
  "id": "https://openalex.org/A5029218215",
- "citations": 4837,
+ "citations": 4838,
  "works": 196,
  "hIndex": 35,
  "i10Index": 87,
@@ -95,7 +95,7 @@
   {
    "year": 2026,
    "works": 32,
-   "citations": 501
+   "citations": 502
   }
  ]
 }
