@@ -1,8 +1,19 @@
 {
- "fetchedAt": "2027-01-01T12:45:04+00:00",
+ "fetchedAt": "2027-01-02T11:26:01+00:00",
  "orcid": "0000-0001-8175-2201",
  "name": "Javier Prieto",
  "works": [
+  {
+   "id": 238589088,
+   "title": "An SSI framework for IIoT data access and management",
+   "subtitle": "",
+   "year": 2027,
+   "type": "journal-article",
+   "venue": "Computer Networks",
+   "doi": "10.1016/j.comnet.2026.113071",
+   "url": "https://doi.org/10.1016/j.comnet.2026.113071",
+   "issn": ""
+  },
   {
    "id": 204250107,
    "title": "A Smart-Grid Device Model that Learns by Probabilistic Boolean Network",
@@ -2040,7 +2051,7 @@
  ],
  "fundings": [],
  "counts": {
-  "works": 178,
+  "works": 179,
   "fundings": 0,
   "peerReviews": 6
  }
